@@ -1,4 +1,4 @@
-# Getting Started
+
 `spur` is a tool for creating [tumblr themes](https://www.tumblr.com/docs/en/custom_themes) using [react.js](https://facebook.github.io/react/). There's 3 things you need to know.
 
 ## The CLI
