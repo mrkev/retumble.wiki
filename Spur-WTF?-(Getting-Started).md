@@ -1,7 +1,7 @@
 
 `spur` is a tool for creating [tumblr themes](https://www.tumblr.com/docs/en/custom_themes) using [react.js](https://facebook.github.io/react/). There's 3 things you need to know.
 
-## The CLI
+## 1. The CLI
 
 You can call `spur` with any of these three commands;
 
@@ -22,7 +22,7 @@ Visit `localhost:4410` and you're good to go. Make a few edits. Or don't. Ready 
 
 Head over to the tumblr [appearance editor](http://tumblr.com/customize), hit that "Edit HTML" button and paste all this in there. The theme won't show on the preview because we're doing some next level hacking here, but if you save and visit as any normal user would it should all work.
 
-## The Structure 
+## 2. The Structure 
 
 Open `package.json` and find `main`.
 
@@ -36,7 +36,7 @@ That's the JSON object for the page you're currently in, which get's fed into th
 
 Detailed specs for the object coming soon.
 
-# The extras
+# 3. The extras
 
 Spur also offers some pre-build components so you don't have to do the boring parts. But I'll document those later.
 
